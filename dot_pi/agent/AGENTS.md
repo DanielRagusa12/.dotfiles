@@ -6,6 +6,12 @@
 - Before editing, check the staged, unstaged, and untracked changes. Stage only the paths or hunks that belong to your work, and review the entire staged diff before committing. Do not include or unstage someone else's changes. If unrelated changes are already staged, or if overlapping edits cannot be separated confidently, ask before committing. Coordinate with other agents before writing to the same worktree.
 - Leave unfinished work uncommitted and say what remains. Report the commits you made and any remaining changes. Don't push or rewrite history unless the user asks.
 
+## Task branches and worktrees
+
+- Before editing for a distinct implementation task that should be reviewed or merged separately, create or reuse one task branch from the repo's configured base. Keep follow-ups, cleanup, and review fixes on that branch. A new message does not mean a new task. Don't branch for read-only work or when the user or repo directs otherwise.
+- In Orca, reuse the existing task workspace when it already has the right branch. For a separate task, use Orca to create or reuse a managed worktree and use the branch Orca checks out. Don't create a parallel raw Git worktree, switch an existing Orca workspace to an unrelated branch, or move a running session to a different checkout. Independent tasks start from Orca's configured repo base. Stack on another task branch only when that dependency is intended. Worktree creation is not permission to launch or delegate to another agent.
+- Outside Orca, use a local task branch in a clean checkout you own. If another agent is using the checkout or it has unrelated edits, use a separate worktree rather than switching branches or stashing changes. If the task scope or correct base is ambiguous and would change how the work is reviewed, ask. Don't publish a branch or open a PR unless asked.
+
 ## Git attribution
 
 When creating Git commits or pull requests, use the user's configured Git identity. Do not add AI authors or co-authors, AI attribution bylines, or AI session links.
