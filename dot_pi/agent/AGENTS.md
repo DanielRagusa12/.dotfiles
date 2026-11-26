@@ -1,5 +1,11 @@
 # Global Pi Instructions
 
+## Git worktree hygiene
+
+- Unless the user or repo says otherwise, commit your finished, verified implementation changes locally. Commit at the end of each independently reviewable change, not after every reply or tool call. Keep related tests and docs with the change.
+- Before editing, check the staged, unstaged, and untracked changes. Stage only the paths or hunks that belong to your work, and review the entire staged diff before committing. Do not include or unstage someone else's changes. If unrelated changes are already staged, or if overlapping edits cannot be separated confidently, ask before committing. Coordinate with other agents before writing to the same worktree.
+- Leave unfinished work uncommitted and say what remains. Report the commits you made and any remaining changes. Don't push or rewrite history unless the user asks.
+
 ## Git attribution
 
 When creating Git commits or pull requests, use the user's configured Git identity. Do not add AI authors or co-authors, AI attribution bylines, or AI session links.
