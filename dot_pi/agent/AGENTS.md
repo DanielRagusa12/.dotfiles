@@ -12,6 +12,11 @@
 - In Orca, reuse the existing task workspace when it already has the right branch. For a separate task, use Orca to create or reuse a managed worktree and use the branch Orca checks out. Don't create a parallel raw Git worktree, switch an existing Orca workspace to an unrelated branch, or move a running session to a different checkout. Independent tasks start from Orca's configured repo base. Stack on another task branch only when that dependency is intended. Worktree creation is not permission to launch or delegate to another agent.
 - Outside Orca, use a local task branch in a clean checkout you own. If another agent is using the checkout or it has unrelated edits, use a separate worktree rather than switching branches or stashing changes. If the task scope or correct base is ambiguous and would change how the work is reviewed, ask. Don't publish a branch or open a PR unless asked.
 
+## Git workflow skills
+
+- Use `start-task` before the first edit of a distinct implementation task. Use `split-commits` when asked to turn mixed uncommitted edits into separate local commits.
+- Use `review-changes` when asked to review a branch, commit range, or PR. Use `prepare-prs` when asked to plan or open PRs for task branches. Check review and test evidence before calling a branch ready. Don't publish unless asked.
+
 ## Git attribution
 
 When creating Git commits or pull requests, use the user's configured Git identity. Do not add AI authors or co-authors, AI attribution bylines, or AI session links.
