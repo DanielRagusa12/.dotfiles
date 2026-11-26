@@ -15,7 +15,7 @@
 ## Git workflow skills
 
 - Use `start-task` before the first edit of a distinct implementation task. Use `split-commits` when asked to turn mixed uncommitted edits into separate local commits.
-- Use `review-changes` when asked to review a branch, commit range, or PR. A review request or direct use of that skill authorizes one fresh Pi reviewer with the parent session's current model and thinking level. The parent reports whether the review cleared the changes or what needs fixing. Don't substitute a self-review unless the user asks for one.
+- Use `review-changes` when asked to review a branch, commit range, or PR. It wraps pi-subagents' review loop with fresh reviewers using the parent session's current model and thinking level. A plain review authorizes one read-only round; a request to review and fix authorizes the bounded loop. The parent reports whether the change cleared or what remains. Don't substitute a self-review unless the user asks for one.
 - Use `prepare-prs` when asked to plan or open PRs for task branches. Check review and test evidence before calling a branch ready. Don't publish unless asked.
 
 ## Git attribution
