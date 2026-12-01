@@ -9,7 +9,13 @@ local main_mod = "SUPER"
 
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprpaper")
-    hl.exec_cmd("command -v hypridle >/dev/null && exec hypridle")
+    hl.exec_cmd([[
+        if command -v hypridle >/dev/null; then
+            exec hypridle
+        elif [ -x "$HOME/.local/bin/hypridle" ]; then
+            exec "$HOME/.local/bin/hypridle"
+        fi
+    ]])
     hl.exec_cmd("pkill -x waybar; sleep 1; exec waybar")
     hl.exec_cmd("solaar --window=hide")
     hl.exec_cmd("wl-paste --type text --watch cliphist store")
