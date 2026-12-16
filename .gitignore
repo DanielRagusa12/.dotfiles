@@ -1,8 +1,9 @@
 .pi/
 AGENTS.md
 
-# Prevent accidental staging of Pi credentials in Chezmoi's source tree.
-/*dot_pi/*agent/*auth.json*
-
-# Pi rewrites this with machine state (deviceId, changelog version); kept locally only
-dot_pi/agent/settings.json
+# AI harness config belongs to ~/Projects/recipi and the harnesses, never this repo.
+# Blocks re-adding it here, including credentials such as Pi's auth.json.
+/dot_pi/
+/dot_agents/
+/dot_claude/
+/dot_codex/

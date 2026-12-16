@@ -22,34 +22,11 @@ AGENTS.md
 # Tool installations and application data
 .bun
 
-# Pi credentials, session history, generated state, and installed artifacts
-.pi/agent/auth.json
-.pi/agent/models-store.json
-.pi/agent/mcp-auth.json
-.pi/agent/sessions
-.pi/agent/opencode-subagents
-.pi/agent/extensions/opencode-subagents
-.pi/agent/disabled-extensions
-.pi/agent/local-packages
-.pi/agent/bin
-.pi/agent/npm
-.pi/agent/git
-.pi/agent/**/node_modules
-.pi/agent/**/.env
-.pi/agent/**/.env.*
-.pi/agent/**/*.log
-.pi/agent/trust.json
-
-# Orca installs and updates these itself and tracks their digests
-.agents/.orca-skill-digests
-.agents/skills/orca-cli
-.agents/skills/orca-computer-use
-.agents/skills/orchestration
-.agents/skills/computer-use
-.pi/agent/extensions/orca-*.ts
-
-# Herdr's Pi integration; Herdr overwrites it on install and update
-.pi/agent/extensions/herdr-agent-state.ts
+# AI harness folders. ~/Projects/recipi owns the AI setup (skills, extensions,
+# instructions) and its tools/install links them; each harness and Orca/Herdr
+# own the rest. Chezmoi never manages these.
+.pi
+.agents
 
 # Herdr and Orca OpenCode integrations, managed by those apps
 .config/opencode/plugins/herdr-agent-state.js
